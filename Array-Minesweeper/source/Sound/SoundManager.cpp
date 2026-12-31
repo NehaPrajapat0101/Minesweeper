@@ -1,4 +1,4 @@
-#include "../../header/Sound/SoundManager.h"
+#include "../../header/Sound/SoundManager.hpp"
 #include <iostream>
 
 namespace Sound

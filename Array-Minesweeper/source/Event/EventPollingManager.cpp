@@ -1,5 +1,5 @@
-#include "../../header/Event/EventPollingManager.h"
-#include "../../header/GameWindow/GameWindowManager.h"
+#include "../../header/Event/EventPollingManager.hpp"
+#include "../../header/GameWindow/GameWindowManager.hpp"
 
 namespace Event
 {

@@ -1,4 +1,5 @@
-#include "../../header/GameWindow/GameWindowManager.h"
+#include<iostream>
+#include "../../header/GameWindow/GameWindowManager.hpp"
 
 namespace GameWindow
 {
