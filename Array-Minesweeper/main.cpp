@@ -1,4 +1,4 @@
-#include "header/GameLoop/GameLoop.h"
+#include "header/GameLoop/GameLoop.hpp"
 
 int main()
 {

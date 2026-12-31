@@ -2,28 +2,27 @@
 
 #include <SFML/Graphics.hpp>
 
-namespace Gameplay
-{
-    class Board
-    {
-    private:
+namespace Gameplay {
 
-        // Board Rendering
-        const float boardWidth = 866.f;
-        const float boardHeight = 1080.f;
+	class Board {
+		private:
+			const float boardWidth = 866.f;
+			const float boardHeight = 1080.f;
+			
+			const float boardPosition = 530.f;
 
-        const float boardPosition = 530.f;
+			const std::string boardTexturePath = "assets/textures/board.png";
 
-        const std::string boardTexturePath = "assets/textures/board.png";
+			sf::Texture boardTexture;
+			sf::Sprite boardSprite;
 
-        sf::Texture boardTexture;
-        sf::Sprite boardSprite;
+			void initializeBoardImage();
+			void initialize();
 
-        void initializeBoardImage();
-        void initialize();
+		public:
 
-    public:
-        Board();
-        void render(sf::RenderWindow& window);
-    };
+			Board();
+
+			void render(sf::RenderWindow& window);
+	};
 }

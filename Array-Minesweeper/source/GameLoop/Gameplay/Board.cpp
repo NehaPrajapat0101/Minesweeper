@@ -1,5 +1,5 @@
 #include "../../header/GameLoop/Gameplay/Board.h"
-#include "../../header/GameLoop/Gameplay/GameplayManager.h"
+#include "../../header/GameLoop/Gameplay/GameplayManager.hpp"
 #include <iostream>
 
 namespace Gameplay
@@ -21,9 +21,11 @@ namespace Gameplay
             std::cerr << "Failed to load board texture!" << std::endl;
             return;
         }
+
         boardSprite.setTexture(boardTexture);
         boardSprite.setPosition(boardPosition, 0);
-        boardSprite.setScale(boardWidth / boardTexture.getSize().x, boardHeight / boardTexture.getSize().y);
+        boardSprite.setScale(boardWidth / boardTexture.getSize().x, 
+                             boardHeight / boardTexture.getSize().y);
     }
 
     void Board::render(sf::RenderWindow& window)
