@@ -1,6 +1,8 @@
 #pragma once
 #include <SFML/Graphics.hpp>
+#include "../../../GameLoop/Gameplay/Cell.h"
 #include "../../header/Event/EventPollingManager.h"
+#include <random>
 #include <functional>
 
 namespace UIElements {
@@ -18,19 +20,23 @@ namespace UIElements {
         RELEASED
     };
 
-    class Button {
-    private:
-        sf::Texture button_texture;
-        sf::Sprite buttonSprite;
+    class Button 
+    {
+        private:
+            Cell* cell;
+
+            sf::Texture button_texture;
+            sf::Sprite buttonSprite;
 
 
-        void initialize(const std::string& texture_path, const sf::Vector2f& position, float width, float height);
+            void initialize(const std::string& texture_path, const sf::Vector2f& position, float width, float height);
+            void createBoard();
 
-    public:
-        Button(const std::string& texture_path, const sf::Vector2f& position, float width, float height);
+        public:
+            Button(const std::string& texture_path, const sf::Vector2f& position, float width, float height);
 
-        void render(sf::RenderWindow& window) const;
+            void render(sf::RenderWindow& window) const;
 
-        void setTextureRect(const sf::IntRect& rect);
+            void setTextureRect(const sf::IntRect& rect);
     };
 }
