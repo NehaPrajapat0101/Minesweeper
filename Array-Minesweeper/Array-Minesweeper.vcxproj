@@ -133,7 +133,9 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
+    <ClCompile Include="source\UI\UIElements\Button\Button.cpp" />
     <ClCompile Include="source\Sound\SoundManager.cpp" />
+    <ClCompile Include="source\GameLoop\Gameplay\Cell.cpp" />
     <ClCompile Include="source\GameLoop\Gameplay\Board.cpp" />
     <ClCompile Include="source\GameLoop\Gameplay\GameplayManager.cpp" />
     <ClCompile Include="source\GameLoop\GameLoop.cpp" />
@@ -144,6 +146,8 @@
     <ClCompile Include="source\Time\TimeManager.cpp" />
   </ItemGroup>
   <ItemGroup>
+    <ClInclude Include="header\UI\UIElements\Button\Button.h" />
+    <ClInclude Include="header\GameLoop\Gameplay\Cell.h" />
     <ClInclude Include="header\GameLoop\Gameplay\Board.h" />
     <ClInclude Include="header\GameLoop\Gameplay\GameplayManager.h" />
     <ClInclude Include="header\GameLoop\GameLoop.h" />

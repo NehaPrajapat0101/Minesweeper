@@ -2,9 +2,12 @@
 #include "../../header/GameWindow/GameWindowManager.h"
 #include "../../header/Event/EventPollingManager.h"
 #include "../../header/UI/SplashScreen/SplashScreenManager.h"
+#include "Gameplay/GameplayManager.h"
 
 using namespace GameWindow;
 using namespace Event;
+using namespace Gameplay;
+using namespace UIElements;
 using namespace UI;
 
 enum class GameState
@@ -22,6 +25,7 @@ private:
 
     sf::RenderWindow* game_window;
     SplashScreenManager* splash_screen_manager;
+    GameplayManager* gameplay_manager;
 
     static GameState current_state;
 

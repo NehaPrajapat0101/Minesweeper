@@ -1,28 +1,54 @@
 #pragma once
 
 #include <SFML/Graphics.hpp>
+#include <random>
+#include "../../header/GameLoop/Gameplay/Cell.h"
+#include "../../header/Event/EventPollingManager.h"
 
-namespace Gameplay {
+namespace Gameplay
+{
 
-	class Board {
-		private:
-			const float boardWidth = 866.f;
-			const float boardHeight = 1080.f;
-			
-			const float boardPosition = 530.f;
+    class Board
+    {
+    private:
+        // Board Constants
+        static const int numberOfRows = 9;
+        static const int numberOfColumns = 9;
+        static const int minesCount = 9;
 
-			const std::string boardTexturePath = "assets/textures/board.png";
+        // State and View Members
+        Cell* cell;
 
-			sf::Texture boardTexture;
-			sf::Sprite boardSprite;
+        const float horizontalCellPadding = 115.f;
+        const float verticalCellPadding = 329.f;
 
-			void initializeBoardImage();
-			void initialize();
+        // Board Rendering
+        const float boardWidth = 866.f;
+        const float boardHeight = 1080.f;
+        const float boardPosition = 530.f;
+        const std::string boardTexturePath = "assets/textures/board.png";
+        sf::Texture boardTexture;
+        sf::Sprite boardSprite;
 
-		public:
+        // Randomization
+        std::default_random_engine randomEngine;
+        std::random_device randomDevice;
 
-			Board();
+        // Private helper methods
+        void initialize();
+        void initializeBoardImage();
 
-			void render(sf::RenderWindow& window);
-	};
+        void createBoard();
+        float getCellWidthInBoard() const;
+        float getCellHeightInBoard() const;
+        void deleteBoard();
+
+    public:
+        Board();
+        ~Board();
+
+        // Game flow methods
+        void render(sf::RenderWindow& window);
+
+    };
 }

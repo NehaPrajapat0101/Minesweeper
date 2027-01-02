@@ -1,8 +1,8 @@
 #include "../../header/UI/SplashScreen/SplashScreenManager.h"
 #include <iostream>
 
-#include "../../../header/GameLoop/GameLoop.hpp"
-#include "../../../header/Time/TimeManager.hpp"
+#include "../../../header/GameLoop/GameLoop.h"
+#include "../../../header/Time/TimeManager.h"
 
 namespace UI
 {
@@ -42,7 +42,8 @@ namespace UI
             game_window->draw(logo_sprite);
         else
         {
-            GameLoop::setGameState(GameState::GAMEPLAY);  //change the game state
+            elapsed_time = 0.0f;
+            GameLoop::setGameState(GameState::GAMEPLAY);
         }
     }
 }
